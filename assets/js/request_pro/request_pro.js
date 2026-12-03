@@ -1,7 +1,7 @@
 console.log("executing:", "request_pro.js");
 
-import {openErrorModal, openSuccessModal} from "../global/modal.js?v=1fd4e8fd.23fc4063";
-import {clearFieldError, markInvalidFields, focusField} from "../global/checkFieldsValidity.js?v=1fd4e8fd.23fc4063";
+import {openErrorModal, openSuccessModal} from "../global/modal.js?v=348168fe.bdc282da";
+import {clearFieldError, markInvalidFields, focusField} from "../global/checkFieldsValidity.js?v=348168fe.bdc282da";
 
 /* === VARIABLES === */
 const requestContainer = document.getElementById("request-container");

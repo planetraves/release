@@ -1,7 +1,7 @@
 console.log("executing:", "edit_event.js");
 
-import { openErrorModal, openSuccessModal } from "../global/modal.js?v=1fd4e8fd.23fc4063";
-import { initEventForm, getEventFormPayload, uploadImageFile, loadProfiles, setCreatorFields } from "../global/eventform.js?v=1fd4e8fd.23fc4063";
+import { openErrorModal, openSuccessModal } from "../global/modal.js?v=348168fe.bdc282da";
+import { initEventForm, getEventFormPayload, uploadImageFile, loadProfiles, setCreatorFields } from "../global/eventform.js?v=348168fe.bdc282da";
 
 /* === VARIABLES === */
 const hash = window.location.hash.substring(1);
