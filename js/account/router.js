@@ -2,14 +2,14 @@ import {
     closeModal, openConfirmModal, confirm,
     setConfirmBtnState, openModeratorCharterModal,
     copyShareLink, shareEventNatively
-} from "../global/modal.js?v=348168fe.bdc282da";
+} from "../global/modal.js?v=9c56ca2c.15e29de0";
 
 import {
     showSignup, showLogin, showResetPassword, signup, login, logout,
     sendResetPasswordRequest, updateProfile, openPendingEvent, openMyEvent, openProfile,
     searchInput, shareEvent, emailEvent, sharePendingEvent, shareProfile, handleAccordion,
     goToPendingRequests
-} from "./account.js?v=348168fe.bdc282da";
+} from "./account.js?v=9c56ca2c.15e29de0";
 
 async function handleClick(el) {
     switch (el.dataset.action) {
